@@ -15,6 +15,7 @@ import java.io.File;
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.sql.SQLException;
 import java.util.function.IntConsumer;
 import java.util.concurrent.ExecutionException;
 import java.util.concurrent.CancellationException;
@@ -134,7 +135,7 @@ public class EditorGUI extends javax.swing.JFrame {
         databaseConnectionPasswordField = new javax.swing.JTextField();
         databaseConnectionUserField = new javax.swing.JTextField();
         databaseConnectionUrlField = new javax.swing.JTextField();
-        jButton1 = new javax.swing.JButton();
+        databaseConnectionSendSqlButton = new javax.swing.JButton();
         jTabbedPane1 = new javax.swing.JTabbedPane();
         jScrollPane2 = new javax.swing.JScrollPane();
         alertsTextPane = new javax.swing.JTextPane();
@@ -263,7 +264,12 @@ public class EditorGUI extends javax.swing.JFrame {
 
         databaseConnectionUrlField.setText("localhost");
 
-        jButton1.setText("Zur Datenbank senden");
+        databaseConnectionSendSqlButton.setText("Zur Datenbank senden");
+        databaseConnectionSendSqlButton.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                databaseConnectionSendSqlButtonActionPerformed(evt);
+            }
+        });
 
         javax.swing.GroupLayout jPanel1Layout = new javax.swing.GroupLayout(jPanel1);
         jPanel1.setLayout(jPanel1Layout);
@@ -272,7 +278,7 @@ public class EditorGUI extends javax.swing.JFrame {
             .addGroup(jPanel1Layout.createSequentialGroup()
                 .addContainerGap()
                 .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                    .addComponent(jButton1, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addComponent(databaseConnectionSendSqlButton, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                     .addGroup(jPanel1Layout.createSequentialGroup()
                         .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
                             .addComponent(databaseConnectionLabel)
@@ -307,7 +313,7 @@ public class EditorGUI extends javax.swing.JFrame {
                     .addComponent(databaseConnectionUrlLabel)
                     .addComponent(databaseConnectionUrlField, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                .addComponent(jButton1)
+                .addComponent(databaseConnectionSendSqlButton)
                 .addContainerGap())
         );
 
@@ -609,6 +615,10 @@ public class EditorGUI extends javax.swing.JFrame {
         // TODO add your handling code here:
     }//GEN-LAST:event_databaseConnectionPasswordFieldActionPerformed
 
+    private void databaseConnectionSendSqlButtonActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_databaseConnectionSendSqlButtonActionPerformed
+        performDatabaseSql();
+    }//GEN-LAST:event_databaseConnectionSendSqlButtonActionPerformed
+
     /**
      * @param args the command line arguments
      */
@@ -644,6 +654,7 @@ public class EditorGUI extends javax.swing.JFrame {
     private javax.swing.JLabel databaseConnectionLabel;
     private javax.swing.JTextField databaseConnectionPasswordField;
     private javax.swing.JLabel databaseConnectionPasswordLabel;
+    private javax.swing.JButton databaseConnectionSendSqlButton;
     private javax.swing.JTextField databaseConnectionUrlField;
     private javax.swing.JLabel databaseConnectionUrlLabel;
     private javax.swing.JTextField databaseConnectionUserField;
@@ -655,7 +666,6 @@ public class EditorGUI extends javax.swing.JFrame {
     private javax.swing.JMenu helpMenu;
     private javax.swing.JCheckBox ignoreCaseCheckBox;
     private javax.swing.JMenuItem infoHelpMenuItem;
-    private javax.swing.JButton jButton1;
     private javax.swing.JMenuBar jMenuBar1;
     private javax.swing.JPanel jPanel1;
     private javax.swing.JScrollPane jScrollPane2;
@@ -727,6 +737,24 @@ public class EditorGUI extends javax.swing.JFrame {
         );
         alertsTextPane.setText(ResultFormatterHelper.formatReplaceAllResult(replacementCount));
         editor.requestFocusInWindow();
+    }
+    
+    private void performDatabaseSql() {
+        String user = databaseConnectionUserField.getText();
+        String password = databaseConnectionPasswordField.getText();
+        String url = databaseConnectionUrlField.getText();
+        
+        try (var db = new DataBase(user, password, url)) {
+            var rs = db.getConnection().createStatement().executeQuery(editor.getText());
+            if (rs.next()) {
+                alertsTextPane.setText("true");
+            } else {
+                alertsTextPane.setText("false");
+            }
+        } catch (SQLException ex) {
+            System.getLogger(EditorGUI.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
+            alertsTextPane.setText("Error.");
+        }
     }
 
     private boolean validateSearchTerm(String searchString) {

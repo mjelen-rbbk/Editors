@@ -400,7 +400,7 @@
               <Group type="102" alignment="0" attributes="0">
                   <EmptySpace max="-2" attributes="0"/>
                   <Group type="103" groupAlignment="0" attributes="0">
-                      <Component id="jButton1" max="32767" attributes="0"/>
+                      <Component id="databaseConnectionSendSqlButton" max="32767" attributes="0"/>
                       <Group type="102" attributes="0">
                           <Group type="103" groupAlignment="0" max="-2" attributes="0">
                               <Component id="databaseConnectionLabel" min="-2" max="-2" attributes="0"/>
@@ -446,7 +446,7 @@
                       <Component id="databaseConnectionUrlField" alignment="3" min="-2" max="-2" attributes="0"/>
                   </Group>
                   <EmptySpace max="32767" attributes="0"/>
-                  <Component id="jButton1" min="-2" max="-2" attributes="0"/>
+                  <Component id="databaseConnectionSendSqlButton" min="-2" max="-2" attributes="0"/>
                   <EmptySpace max="-2" attributes="0"/>
               </Group>
           </Group>
@@ -485,10 +485,13 @@
             <Property name="text" type="java.lang.String" value="localhost"/>
           </Properties>
         </Component>
-        <Component class="javax.swing.JButton" name="jButton1">
+        <Component class="javax.swing.JButton" name="databaseConnectionSendSqlButton">
           <Properties>
             <Property name="text" type="java.lang.String" value="Zur Datenbank senden"/>
           </Properties>
+          <Events>
+            <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="databaseConnectionSendSqlButtonActionPerformed"/>
+          </Events>
         </Component>
       </SubComponents>
     </Container>

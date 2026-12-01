@@ -13,20 +13,22 @@ import java.sql.*;
 public class DataBase implements AutoCloseable {
 
     public String driver = "org.hsqldb.jdbc.JDBCDriver";
-    public String url = "jdbc:hsqldb:hsql://localhost/";
-    public String usr = "SA";
+    public String url = "jdbc:hsqldb:hsql://";
+    public String user = "";
     public String passwd = "";
 
     private Connection con;
     private final String connectionUrl;
 
-    public DataBase(String dbName) {
-        this.connectionUrl = url + dbName;
+    public DataBase(String user, String passwd, String dbHost) {
+        this.user = user;
+        this.passwd = passwd;
+        this.connectionUrl = url + dbHost;
 
         // Treiber laden wenn erforderlich
         try { // kann unter JDK 8 entfallen
             Class.forName(driver);
-            con = DriverManager.getConnection(connectionUrl, usr, passwd);
+            con = DriverManager.getConnection(connectionUrl, this.user, passwd);
         } catch (ClassNotFoundException | SQLException e) {
             System.err.println("Fehler: " + e + " beim Verbindungsaufbau.");
         }
@@ -35,7 +37,7 @@ public class DataBase implements AutoCloseable {
     public Connection getConnection() {
         try {
             if (con == null || !con.isValid(0)) {
-                con = DriverManager.getConnection(connectionUrl, usr, passwd);
+                con = DriverManager.getConnection(connectionUrl, user, passwd);
             }
         } catch (SQLException e) {
             System.err.println("Fehler: " + e + " beim Verbindungsaufbau.");
