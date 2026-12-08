@@ -48,8 +48,8 @@ public class MiniCalcTest {
     }
 
     @Test
-    public void testMain() {
-        System.out.println("minicalc.MiniCalcTest.testMain()");
+    public void test20CalcButtonPlus() {
+        System.out.println("minicalc.MiniCalcTest.test20CalcButtonPlus()");
         gui.inputField1.setText("1");
         gui.inputField2.setText("2");
         gui.calculateButton.doClick();
@@ -62,5 +62,14 @@ public class MiniCalcTest {
         gui.calculateButton.doClick();
         
         assertEquals("4.6", gui.outputField.getText());
+    }
+    
+    @Test
+    public void test60CalcInputField1ReturnFocusTransfer() {
+        System.out.println("minicalc.MiniCalcTest.test60CalcInputField1ReturnFocusTransfer()");
+        gui.inputField1.setText("1");
+        gui.inputField1.postActionEvent();
+        
+        assertTrue(gui.inputField2.isFocusOwner());
     }
 }

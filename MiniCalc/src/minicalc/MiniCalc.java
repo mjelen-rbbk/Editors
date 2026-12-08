@@ -94,7 +94,7 @@ public class MiniCalc extends javax.swing.JFrame {
     }// </editor-fold>//GEN-END:initComponents
 
     private void inputField1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_inputField1ActionPerformed
-        // TODO add your handling code here:
+        inputField2.requestFocusInWindow();
     }//GEN-LAST:event_inputField1ActionPerformed
 
     private void calculateButtonActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_calculateButtonActionPerformed
