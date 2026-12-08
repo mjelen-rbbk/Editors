@@ -11,6 +11,8 @@ package minicalc;
 public class MiniCalc extends javax.swing.JFrame {
     
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(MiniCalc.class.getName());
+    public static MiniCalc gui;
+    public static volatile boolean initDone = false;
 
     /**
      * Creates new form MiniCalc
@@ -28,22 +30,95 @@ public class MiniCalc extends javax.swing.JFrame {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
+        inputField1 = new javax.swing.JTextField();
+        operationChooser = new javax.swing.JComboBox<>();
+        inputField2 = new javax.swing.JTextField();
+        calculateButton = new javax.swing.JButton();
+        outputField = new javax.swing.JTextField();
+
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
+        setName("miniCalc"); // NOI18N
+
+        inputField1.setText("0");
+        inputField1.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                inputField1ActionPerformed(evt);
+            }
+        });
+
+        operationChooser.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "+", "-", "*", "/", "%" }));
+
+        inputField2.setText("0");
+
+        calculateButton.setText("Berechnen");
+        calculateButton.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                calculateButtonActionPerformed(evt);
+            }
+        });
+
+        outputField.setEditable(false);
+        outputField.setText("0");
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(getContentPane());
         getContentPane().setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 400, Short.MAX_VALUE)
+            .addGroup(layout.createSequentialGroup()
+                .addContainerGap()
+                .addGroup(layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+                    .addComponent(inputField1)
+                    .addComponent(operationChooser, 0, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addComponent(inputField2)
+                    .addComponent(calculateButton, javax.swing.GroupLayout.DEFAULT_SIZE, 176, Short.MAX_VALUE)
+                    .addComponent(outputField))
+                .addContainerGap())
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 300, Short.MAX_VALUE)
+            .addGroup(layout.createSequentialGroup()
+                .addContainerGap()
+                .addComponent(inputField1, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(operationChooser, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(inputField2, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(calculateButton)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
+                .addComponent(outputField, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
         );
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
 
+    private void inputField1ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_inputField1ActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_inputField1ActionPerformed
+
+    private void calculateButtonActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_calculateButtonActionPerformed
+        double operand1 = Double.parseDouble(inputField1.getText());
+        double operand2 = Double.parseDouble(inputField2.getText());
+        
+        String operation = operationChooser.getSelectedItem().toString();
+        outputField.setText(String.valueOf(calculateResult(operand1, operand2, operation)));
+    }//GEN-LAST:event_calculateButtonActionPerformed
+
+    private double calculateResult(double operand1, double operand2, String operation) {
+        double result = 0;
+        switch (operation) {
+            case "+" -> result = operand1 + operand2;
+            case "-" -> result = operand1 - operand2;
+            case "*" -> result = operand1 * operand2;
+            case "/" -> result = operand1 / operand2;
+            case "%" -> result = operand1 % operand2;
+            default -> throw new UnsupportedOperationException("Unknown operation '" + operation + "'!");
+        }
+        
+        return result;
+    }
+    
     /**
      * @param args the command line arguments
      */
@@ -66,9 +141,18 @@ public class MiniCalc extends javax.swing.JFrame {
         //</editor-fold>
 
         /* Create and display the form */
-        java.awt.EventQueue.invokeLater(() -> new MiniCalc().setVisible(true));
+        java.awt.EventQueue.invokeLater(() -> {
+            gui = new MiniCalc();
+            gui.setVisible(true);
+            initDone = true;
+        });
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    public javax.swing.JButton calculateButton;
+    public javax.swing.JTextField inputField1;
+    public javax.swing.JTextField inputField2;
+    public javax.swing.JComboBox<String> operationChooser;
+    public javax.swing.JTextField outputField;
     // End of variables declaration//GEN-END:variables
 }
