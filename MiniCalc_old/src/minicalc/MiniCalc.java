@@ -49,6 +49,11 @@ public class MiniCalc extends javax.swing.JFrame {
         operationChooser.setModel(new javax.swing.DefaultComboBoxModel<>(new String[] { "+", "-", "*", "/", "%" }));
 
         inputField2.setText("0");
+        inputField2.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                inputField2ActionPerformed(evt);
+            }
+        });
 
         calculateButton.setText("Berechnen");
         calculateButton.addActionListener(new java.awt.event.ActionListener() {
@@ -104,6 +109,10 @@ public class MiniCalc extends javax.swing.JFrame {
         String operation = operationChooser.getSelectedItem().toString();
         outputField.setText(String.valueOf(calculateResult(operand1, operand2, operation)));
     }//GEN-LAST:event_calculateButtonActionPerformed
+
+    private void inputField2ActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_inputField2ActionPerformed
+        calculateButton.requestFocusInWindow();
+    }//GEN-LAST:event_inputField2ActionPerformed
 
     private double calculateResult(double operand1, double operand2, String operation) {
         double result = 0;
