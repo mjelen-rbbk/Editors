@@ -32,6 +32,7 @@ public class ProduktverwaltungTest {
     @Before public void vorbereiten() throws Exception {
         Testdatenbank.skriptAusfuehren("/testdaten.sql");
         gui = imEdt(Produktverwaltung::new);
+        gui.setVisible(true);
     }
 
     @After public void fensterSchliessen() throws Exception {
