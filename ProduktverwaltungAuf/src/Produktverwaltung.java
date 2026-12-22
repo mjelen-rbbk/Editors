@@ -391,11 +391,13 @@ public class Produktverwaltung extends javax.swing.JFrame {
     }//GEN-LAST:event_buAendernActionPerformed
 
     private void buNeuActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_buNeuActionPerformed
+        int product = neueProduktId(Integer.parseInt(ffNr.getText()));
+        
         try (var con = db.getConnection()) {
             var ps = con.prepareStatement("INSERT INTO Product VALUES ?,?,?");
-            ps.setString(1, ffNr.getText());
-            ps.setString(2, tfName.getText());
-            ps.setDouble(3, Double.parseDouble(ffPreis.getText().replace(',', '.')));
+            ps.setInt(1, product);
+            ps.setString(2, "neues Produkt");
+            ps.setDouble(3, 0d);
             
             ps.execute();
         } catch (SQLException ex) {
@@ -404,7 +406,7 @@ public class Produktverwaltung extends javax.swing.JFrame {
         }
         
         ladeDatenAusDatenbank();
-        selektiereZeile(jTable.getRowCount() - 1);
+        selektiereZeile(sucheZeilenIndex(String.valueOf(product)));
     }//GEN-LAST:event_buNeuActionPerformed
 
     private void buLoeschenActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_buLoeschenActionPerformed
@@ -420,8 +422,24 @@ public class Produktverwaltung extends javax.swing.JFrame {
         
         ladeDatenAusDatenbank();
         selektiereZeile(jTable.getRowCount() - 1);
+        
+        ffNr.setText("");
+        tfName.setText("");
     }//GEN-LAST:event_buLoeschenActionPerformed
 
+    private int neueProduktId(int ausgangsNr) {
+        for (int i = 0; i < jTable.getRowCount(); i++) {
+            if (Integer.parseInt((String) jTable.getValueAt(i, 0)) == ausgangsNr) {
+                ausgangsNr += 1;
+                
+                neueProduktId(ausgangsNr);
+                break;
+            }
+        }
+        
+        return ausgangsNr;
+    }
+    
     private int sucheZeilenIndex(String product) {
         for (int i = 0; i < jTable.getRowCount(); i++) {
             if (jTable.getValueAt(i, 0).equals(product)) {
