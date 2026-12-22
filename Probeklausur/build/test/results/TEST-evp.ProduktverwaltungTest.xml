@@ -1,0 +1,438 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuite errors="0" failures="0" hostname="gayming-machine-cachyos" name="evp.ProduktverwaltungTest" skipped="0" tests="23" time="5.719" timestamp="2026-12-21T17:39:18">
+  <properties>
+    <property name="javac.test.classpath" value="lib/hsqldb-2.7.4.jar:build/classes:lib/junit-4.13.2.jar:lib/hamcrest-core-1.3.jar" />
+    <property name="java.specification.version" value="21" />
+    <property name="jar.index.metainf" value="false" />
+    <property name="libs.spring-framework500.classpath" value="/usr/lib/netbeans/platform/modules/org-apache-commons-logging.jar:/usr/lib/netbeans/java/modules/ext/cglib-2.2.jar:/usr/lib/netbeans/java/modules/ext/spring-5/spring-aop-5.3.31.jar:/usr/lib/netbeans/java/modules/ext/spring-5/spring-aspects-5.3.31.jar:/usr/lib/netbeans/java/modules/ext/spring-5/spring-beans-5.3.31.jar:/usr/lib/netbeans/java/modules/ext/spring-5/spring-context-5.3.31.jar:/usr/lib/netbeans/java/modules/ext/spring-5/spring-context-indexer-5.3.31.jar:/usr/lib/netbeans/java/modules/ext/spring-5/spring-context-support-5.3.31.jar:/usr/lib/netbeans/java/modules/ext/spring-5/spring-core-5.3.31.jar:/usr/lib/netbeans/java/modules/ext/spring-5/spring-expression-5.3.31.jar:/usr/lib/netbeans/java/modules/ext/spring-5/spring-instrument-5.3.31.jar:/usr/lib/netbeans/java/modules/ext/spring-5/spring-jcl-5.3.31.jar:/usr/lib/netbeans/java/modules/ext/spring-5/spring-jdbc-5.3.31.jar:/usr/lib/netbeans/java/modules/ext/spring-5/spring-jms-5.3.31.jar:/usr/lib/netbeans/java/modules/ext/spring-5/spring-messaging-5.3.31.jar:/usr/lib/netbeans/java/modules/ext/spring-5/spring-orm-5.3.31.jar:/usr/lib/netbeans/java/modules/ext/spring-5/spring-oxm-5.3.31.jar:/usr/lib/netbeans/java/modules/ext/spring-5/spring-test-5.3.31.jar:/usr/lib/netbeans/java/modules/ext/spring-5/spring-tx-5.3.31.jar:/usr/lib/netbeans/java/modules/ext/spring-5/spring-web-5.3.31.jar:/usr/lib/netbeans/java/modules/ext/spring-5/spring-webflux-5.3.31.jar:/usr/lib/netbeans/java/modules/ext/spring-5/spring-webmvc-5.3.31.jar:/usr/lib/netbeans/java/modules/ext/spring-5/spring-websocket-5.3.31.jar" />
+    <property name="test.binaryincludes" value="&lt;nothing&gt;" />
+    <property name="platforms.Temurin_21.0.13_9.compiler" value="modern" />
+    <property name="debug-transport" value="dt_socket" />
+    <property name="libs.javaee-web-api-8.0.src" value="" />
+    <property name="java.vendor.url" value="https://openjdk.org/" />
+    <property name="debug.modulepath" value="" />
+    <property name="libs.eclipselink.javadoc" value="/usr/lib/netbeans/java/modules/ext/docs/jakarta.persistence-2.2.3-doc.zip" />
+    <property name="libs.jsp-compilation.src" value="" />
+    <property name="libs.JWSAntTasks.javadoc" value="" />
+    <property name="sun.boot.library.path" value="/usr/lib/jvm/java-21-openjdk/lib" />
+    <property name="sun.java.command" value="org.apache.tools.ant.taskdefs.optional.junit.JUnitTestRunner evp.ProduktverwaltungTest skipNonTests=false filtertrace=true haltOnError=false haltOnFailure=false showoutput=true outputtoformatters=true logfailedtests=true threadid=0 logtestlistenerevents=true formatter=org.apache.tools.ant.taskdefs.optional.junit.BriefJUnitResultFormatter formatter=org.apache.tools.ant.taskdefs.optional.junit.XMLJUnitResultFormatter,/home/mj/Source/git/School/Editors/Probeklausur/build/test/results/TEST-evp.ProduktverwaltungTest.xml crashfile=/home/mj/Source/git/School/Editors/Probeklausur/build/junitvmwatcher13830181974324896076.properties propsfile=/home/mj/Source/git/School/Editors/Probeklausur/build/junit4371517373529182298.properties" />
+    <property name="jdk.debug" value="release" />
+    <property name="basedir" value="/home/mj/Source/git/School/Editors/Probeklausur" />
+    <property name="java.vm.specification.vendor" value="Oracle Corporation" />
+    <property name="java.specification.name" value="Java Platform API Specification" />
+    <property name="libs.jsf20.classpath" value="/usr/lib/netbeans/enterprise/modules/ext/jsf-2_2/javax.faces.jar" />
+    <property name="netbeans.extbrowser.manual_chrome_plugin_install" value="yes" />
+    <property name="libs.jakartaee-api-10.0.maven-pom" value="" />
+    <property name="libs.spring-framework500.javadoc" value="" />
+    <property name="netbeans.default_userdir_root" value="/home/mj/.netbeans" />
+    <property name="libs.jsp-compilation-syscp.src" value="" />
+    <property name="jdk.home" value="/usr/lib/jvm/java-21-openjdk" />
+    <property name="java.runtime.version" value="21.0.13.1+2" />
+    <property name="libs.eclipselink.maven-pom" value="" />
+    <property name="libs.metro.maven-pom" value="" />
+    <property name="libs.JAXB-ENDORSED.javadoc" value="" />
+    <property name="org.openide.awt.SwingBrowserImpl.do-not-block-awt" value="false" />
+    <property name="sun.java2d.noddraw" value="true" />
+    <property name="guice.disable.misplaced.annotation.check" value="true" />
+    <property name="libs.primefaces.javadoc" value="" />
+    <property name="libs.jsp-compilation.javadoc" value="" />
+    <property name="libs.groovy-all.maven-pom" value="" />
+    <property name="libs.restapi.src" value="" />
+    <property name="libs.junit_5.javadoc" value="/usr/lib/netbeans/platform/docs/junit-jupiter-api-5.10.3-javadoc.jar:/usr/lib/netbeans/platform/docs/junit-jupiter-params-5.10.3-javadoc.jar:/usr/lib/netbeans/platform/docs/junit-jupiter-engine-5.10.3-javadoc.jar:/usr/lib/netbeans/platform/docs/opentest4j-1.3.0-javadoc.jar" />
+    <property name="libs.jakartaee-api-11.0.maven-pom" value="" />
+    <property name="java.io.tmpdir" value="/tmp" />
+    <property name="java.version" value="21.0.13.1" />
+    <property name="platforms.Oracle_OpenJDK_21.0.2_13.home" value="/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2" />
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification" />
+    <property name="libs.jakartaee-api-8.0.javadoc" value="/usr/lib/netbeans/enterprise/docs/jakartaee8-doc-api.jar" />
+    <property name="native.encoding" value="UTF-8" />
+    <property name="libs.hamcrest.src" value="" />
+    <property name="java.library.path" value="/usr/java/packages/lib:/usr/lib64:/lib64:/lib:/usr/lib" />
+    <property name="java.vendor" value="Arch Linux" />
+    <property name="libs.groovy-all.src" value="" />
+    <property name="libs.testng.javadoc" value="/usr/lib/netbeans/platform/docs/testng-6.13.1-javadoc.jar" />
+    <property name="run.upgrademodulepath" value="" />
+    <property name="ant.file.Produktverwaltung-impl" value="/home/mj/Source/git/School/Editors/Probeklausur/nbproject/build-impl.xml" />
+    <property name="libs.testng.maven-pom" value="" />
+    <property name="org.openide.version" value="deprecated" />
+    <property name="test.includes" value="evp/ProduktverwaltungTest.java" />
+    <property name="run.classpath" value="lib/hsqldb-2.7.4.jar:build/classes" />
+    <property name="libs.jaxb.src" value="" />
+    <property name="sun.awt.enableExtraMouseButtons" value="true" />
+    <property name="test.src.dir" value="test" />
+    <property name="org.openide.major.version" value="IDE/1" />
+    <property name="ap.proc.none.internal" value="" />
+    <property name="org.openide.specification.version" value="6.2" />
+    <property name="user.timezone" value="Europe/Berlin" />
+    <property name="jar.index" value="false" />
+    <property name="libs.jpa20-persistence.classpath" value="/usr/lib/netbeans/java/modules/ext/eclipselink/jakarta.persistence-2.2.3.jar" />
+    <property name="libs.eclipselinkmodelgen.javadoc" value="" />
+    <property name="java.vm.specification.version" value="21" />
+    <property name="libs.junit_5.classpath" value="/usr/lib/netbeans/platform/modules/ext/junit-jupiter-api-5.10.3.jar:/usr/lib/netbeans/platform/modules/ext/junit-jupiter-params-5.10.3.jar:/usr/lib/netbeans/platform/modules/ext/junit-jupiter-engine-5.10.3.jar:/usr/lib/netbeans/platform/modules/ext/opentest4j-1.3.0.jar" />
+    <property name="libs.JAXB-ENDORSED.maven-pom" value="" />
+    <property name="user.home" value="/home/mj" />
+    <property name="libs.eclipselinkmodelgen.maven-pom" value="" />
+    <property name="have.sources" value="true" />
+    <property name="annotation.processing.processors.list" value="" />
+    <property name="javac.deprecation" value="false" />
+    <property name="build.generated.sources.dir" value="build/generated-sources" />
+    <property name="plugin.manager.check.updates" value="false" />
+    <property name="netbeans.autoupdate.language" value="en" />
+    <property name="polyglot.engine.WarnInterpreterOnly" value="false" />
+    <property name="build.compiler.emacs" value="true" />
+    <property name="libs.eclipselinkmodelgen.src" value="" />
+    <property name="build.classes.excludes" value="**/*.java,**/*.form" />
+    <property name="dist.jar" value="dist/Produktverwaltung.jar" />
+    <property name="libs.jakartaee-web-api-9.0.classpath" value="/usr/lib/netbeans/enterprise/modules/ext/jakarta.jakartaee-web-api-9.0.0.jar" />
+    <property name="modules.supported.internal" value="true" />
+    <property name="libs.jakartaee-web-api-11.0.maven-pom" value="" />
+    <property name="libs.javaee-endorsed-api-7.0.javadoc" value="/usr/lib/netbeans/enterprise/docs/javaee-doc-api.jar" />
+    <property name="os.version" value="7.3.9-1-cachyos" />
+    <property name="jna.nosys" value="false" />
+    <property name="libs.jstl-jakarta.classpath" value="/usr/lib/netbeans/enterprise/modules/ext/jstl-jakarta-impl.jar:/usr/lib/netbeans/enterprise/modules/ext/jstl-jakarta-api.jar" />
+    <property name="netbeans.home" value="/usr/lib/netbeans/platform" />
+    <property name="libs.CopyLibs.javadoc" value="" />
+    <property name="debug-transport-by-os" value="dt_socket" />
+    <property name="libs.jsf20.src" value="" />
+    <property name="libs.javaee-api-8.0.javadoc" value="/usr/lib/netbeans/enterprise/docs/javaee-doc-api.jar" />
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM" />
+    <property name="unnamed.module.internal" value="true" />
+    <property name="libs.jakartaee-api-10.0.javadoc" value="/usr/lib/netbeans/enterprise/docs/jakartaee10-doc-api.jar" />
+    <property name="libs.jstl.javadoc" value="/usr/lib/netbeans/enterprise/docs/javaee-doc-api.jar" />
+    <property name="libs.javaee-endorsed-api-7.0.maven-pom" value="" />
+    <property name="libs.jaxws21.classpath" value="/usr/lib/netbeans/java/modules/ext/jaxws22/api/jakarta.jws-api.jar:/usr/lib/netbeans/java/modules/ext/jaxws22/api/jakarta.xml.soap-api.jar:/usr/lib/netbeans/java/modules/ext/jaxws22/api/jakarta.xml.ws-api.jar:/usr/lib/netbeans/java/modules/ext/jaxws22/FastInfoset.jar:/usr/lib/netbeans/java/modules/ext/jaxws22/gmbal-api-only.jar:/usr/lib/netbeans/java/modules/ext/jaxws22/ha-api.jar:/usr/lib/netbeans/java/modules/ext/jaxws22/jakarta.mail.jar:/usr/lib/netbeans/java/modules/ext/jaxws22/jaxws-rt.jar:/usr/lib/netbeans/java/modules/ext/jaxws22/jaxws-tools.jar:/usr/lib/netbeans/java/modules/ext/jaxws22/management-api.jar:/usr/lib/netbeans/java/modules/ext/jaxws22/mimepull.jar:/usr/lib/netbeans/java/modules/ext/jaxws22/policy.jar:/usr/lib/netbeans/java/modules/ext/jaxws22/saaj-impl.jar:/usr/lib/netbeans/java/modules/ext/jaxws22/stax-ex.jar:/usr/lib/netbeans/java/modules/ext/jaxws22/stax2-api.jar:/usr/lib/netbeans/java/modules/ext/jaxws22/streambuffer.jar:/usr/lib/netbeans/java/modules/ext/jaxws22/woodstox-core.jar:/usr/lib/netbeans/ide/modules/ext/jaxb/api/jaxb-api.jar:/usr/lib/netbeans/ide/modules/ext/jaxb/activation.jar:/usr/lib/netbeans/ide/modules/ext/jaxb/jaxb-impl.jar:/usr/lib/netbeans/ide/modules/ext/jaxb/jaxb-xjc.jar" />
+    <property name="libs.restapi.classpath" value="/usr/lib/netbeans/enterprise/modules/ext/jaxrs-2.1/jakarta.ws.rs-api-2.1.6.jar" />
+    <property name="os.arch" value="amd64" />
+    <property name="build.generated.dir" value="build/generated" />
+    <property name="libs.jakartaee-web-api-11.0.classpath" value="/usr/lib/netbeans/enterprise/modules/ext/jakarta.jakartaee-web-api-11.0.0.jar" />
+    <property name="libs.groovy-all.javadoc" value="" />
+    <property name="libs.jakartaee-api-8.0.classpath" value="/usr/lib/netbeans/enterprise/modules/ext/jakarta.jakartaee-api-8.0.0.jar" />
+    <property name="libs.javaee-web-api-7.0.javadoc" value="/usr/lib/netbeans/enterprise/docs/javaee-doc-api.jar" />
+    <property name="flatlaf.uiScale" value="1.25" />
+    <property name="libs.javaee-endorsed-api-6.0.src" value="" />
+    <property name="libs.javaee-endorsed-api-7.0.classpath" value="/usr/lib/netbeans/enterprise/modules/ext/javaee7-endorsed/javax.annotation-api.jar:/usr/lib/netbeans/enterprise/modules/ext/javaee7-endorsed/javax.xml.soap-api.jar:/usr/lib/netbeans/enterprise/modules/ext/javaee7-endorsed/jaxb-api-osgi.jar:/usr/lib/netbeans/enterprise/modules/ext/javaee7-endorsed/jaxws-api.jar:/usr/lib/netbeans/enterprise/modules/ext/javaee7-endorsed/jsr181-api.jar" />
+    <property name="libs.primefaces.maven-pom" value="" />
+    <property name="org.netbeans.io.suspend" value="0" />
+    <property name="libs.jstl-jakarta.src" value="" />
+    <property name="ant.project.name" value="Produktverwaltung" />
+    <property name="dist.javadoc.dir" value="dist/javadoc" />
+    <property name="default.javac.target" value="21" />
+    <property name="ant.file.type.Produktverwaltung-impl" value="file" />
+    <property name="javac.fork" value="false" />
+    <property name="libs.eclipselink.classpath" value="/usr/lib/netbeans/java/modules/ext/eclipselink/org.eclipse.persistence.core-2.7.12.jar:/usr/lib/netbeans/java/modules/ext/eclipselink/org.eclipse.persistence.asm-9.4.0.jar:/usr/lib/netbeans/java/modules/ext/eclipselink/org.eclipse.persistence.antlr-2.7.12.jar:/usr/lib/netbeans/java/modules/ext/eclipselink/org.eclipse.persistence.jpa-2.7.12.jar:/usr/lib/netbeans/java/modules/ext/eclipselink/org.eclipse.persistence.jpa.jpql-2.7.12.jar:/usr/lib/netbeans/java/modules/ext/eclipselink/org.eclipse.persistence.moxy-2.7.12.jar:/usr/lib/netbeans/java/modules/ext/eclipselink/jakarta.persistence-2.2.3.jar" />
+    <property name="libs.PostgreSQLDriver.maven-pom" value="" />
+    <property name="libs.absolutelayout.src" value="" />
+    <property name="libs.jakartaee-api-11.0.classpath" value="/usr/lib/netbeans/enterprise/modules/ext/jakarta.jakartaee-api-11.0.0.jar" />
+    <property name="testng.mode" value="testng" />
+    <property name="java.vm.compressedOopsMode" value="Zero based" />
+    <property name="netbeans.productversion" value="Apache NetBeans IDE 30" />
+    <property name="libs.javaee-web-api-6.0.javadoc" value="/usr/lib/netbeans/enterprise/docs/javaee-doc-api.jar" />
+    <property name="libs.groovy-all.classpath" value="/usr/lib/netbeans/groovy/modules/ext/groovy-3.0.25.jar:/usr/lib/netbeans/groovy/modules/ext/groovy-ant-3.0.25.jar" />
+    <property name="libs.javaee-api-7.0.maven-pom" value="" />
+    <property name="libs.absolutelayout.javadoc" value="" />
+    <property name="module.build.classes.dir" value="build/classes" />
+    <property name="annotation.processing.processor.options" value="" />
+    <property name="libs.jaxb.maven-pom" value="" />
+    <property name="libs.javaee-api-6.0.maven-pom" value="" />
+    <property name="dist.dir" value="dist" />
+    <property name="ant.file.type.Produktverwaltung" value="file" />
+    <property name="build.dir" value="build" />
+    <property name="java.lang.Runtime.level" value="FINE" />
+    <property name="libs.graaljs.maven-pom" value="" />
+    <property name="netbeans.autoupdate.variant" value="" />
+    <property name="libs.metro.classpath" value="/usr/lib/netbeans/ide/modules/ext/jaxb/activation.jar:/usr/lib/netbeans/enterprise/modules/ext/metro/webservices-api.jar:/usr/lib/netbeans/enterprise/modules/ext/metro/webservices-extra-api.jar:/usr/lib/netbeans/enterprise/modules/ext/metro/webservices-extra.jar:/usr/lib/netbeans/enterprise/modules/ext/metro/webservices-rt.jar:/usr/lib/netbeans/enterprise/modules/ext/metro/webservices-tools.jar" />
+    <property name="libs.metro.src" value="" />
+    <property name="libs.CopyLibs.classpath" value="/usr/lib/netbeans/java/ant/extra/org-netbeans-modules-java-j2seproject-copylibstask.jar" />
+    <property name="libs.jakartaee-api-11.0.javadoc" value="/usr/lib/netbeans/enterprise/docs/jakartaee11-doc-api.jar" />
+    <property name="javac.test.processorpath" value="lib/hsqldb-2.7.4.jar:build/classes:lib/junit-4.13.2.jar:lib/hamcrest-core-1.3.jar" />
+    <property name="libs.javaee-web-api-7.0.maven-pom" value="" />
+    <property name="libs.javaee-web-api-8.0.maven-pom" value="" />
+    <property name="netbeans.dirs" value="/usr/lib/netbeans/nb:/usr/lib/netbeans/ergonomics:/usr/lib/netbeans/ide:/usr/lib/netbeans/extide:/usr/lib/netbeans/java:/usr/lib/netbeans/apisupport:/usr/lib/netbeans/webcommon:/usr/lib/netbeans/websvccommon:/usr/lib/netbeans/enterprise:/usr/lib/netbeans/mobility:/usr/lib/netbeans/profiler:/usr/lib/netbeans/python:/usr/lib/netbeans/php:/usr/lib/netbeans/identity:/usr/lib/netbeans/harness:/usr/lib/netbeans/cnd:/usr/lib/netbeans/cndext:/usr/lib/netbeans/cpplite:/usr/lib/netbeans/dlight:/usr/lib/netbeans/groovy:/usr/lib/netbeans/extra:/usr/lib/netbeans/javacard:/usr/lib/netbeans/javafx:/usr/lib/netbeans/rust:" />
+    <property name="libs.hamcrest.maven-pom" value="" />
+    <property name="javac.processorpath" value="lib/hsqldb-2.7.4.jar" />
+    <property name="libs.javaee-api-6.0.javadoc" value="/usr/lib/netbeans/enterprise/docs/javaee-doc-api.jar" />
+    <property name="libs.JWSAntTasks.maven-pom" value="" />
+    <property name="run.modulepath" value="" />
+    <property name="javac.upgrademodulepath" value="" />
+    <property name="do.archive+manifest.available" value="true" />
+    <property name="apple.laf.useScreenMenuBar" value="true" />
+    <property name="user.country" value="US" />
+    <property name="sun.java.launcher" value="SUN_STANDARD" />
+    <property name="libs.jakartaee-api-9.0.maven-pom" value="" />
+    <property name="libs.jpa20-persistence.src" value="" />
+    <property name="libs.restapi.javadoc" value="" />
+    <property name="javac.test.sourcepath" value="/home/mj/Source/git/School/Editors/Probeklausur/build/empty" />
+    <property name="includes" value="**" />
+    <property name="platforms.Oracle_OpenJDK_21.0.2_13.compiler" value="modern" />
+    <property name="libs.hamcrest.classpath" value="/usr/lib/netbeans/platform/modules/ext/hamcrest-core-1.3.jar" />
+    <property name="libs.JWSAntTasks.classpath" value="/usr/lib/netbeans/java/ant/extra/org-netbeans-modules-javawebstart-anttasks.jar" />
+    <property name="junit.available" value="true" />
+    <property name="javac.processormodulepath" value="" />
+    <property name="libs.jakartaee-api-11.0.src" value="" />
+    <property name="netbeans.hash.code" value="unique=0d149956b-4808-4c35-842d-5cf1d2c051d3_3d36fd14-0bc6-41b7-9dcf-015c45a4c22f" />
+    <property name="libs.jsp-compilation-syscp.maven-pom" value="" />
+    <property name="libs.jstl.src" value="" />
+    <property name="netbeans.running.environment" value="kde" />
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment" />
+    <property name="libs.jaxb.javadoc" value="/usr/lib/netbeans/ide/docs/jaxb-api-doc.jar" />
+    <property name="manifest.available" value="true" />
+    <property name="libs.spring-framework500.maven-pom" value="" />
+    <property name="run.jvmargs.ide" value="" />
+    <property name="platforms.JDK_25__System_.home" value="/usr/lib/jvm/java-25-openjdk" />
+    <property name="ant.core.lib" value="/usr/lib/netbeans/extide/ant/lib/ant.jar" />
+    <property name="libs.jsp-compilation.maven-pom" value="" />
+    <property name="javac.profile.cmd.line.arg" value="" />
+    <property name="libs.jakartaee-web-api-11.0.src" value="" />
+    <property name="libs.jakartaee-api-9.0.classpath" value="/usr/lib/netbeans/enterprise/modules/ext/jakarta.jakartaee-api-9.0.0.jar" />
+    <property name="libs.jstl-jakarta.javadoc" value="/usr/lib/netbeans/enterprise/docs/javaee-doc-api.jar" />
+    <property name="do.archive+main.class.available" value="true" />
+    <property name="javac.test.modulepath" value="" />
+    <property name="libs.jakartaee-api-10.0.src" value="" />
+    <property name="ignore.failing.tests" value="true" />
+    <property name="libs.PostgreSQLDriver.javadoc" value="" />
+    <property name="libs.jsp-compilation-syscp.classpath" value="/usr/lib/netbeans/extide/ant/lib/ant.jar:/usr/lib/netbeans/enterprise/modules/ext/servlet4.0-jsp2.3-api.jar:/usr/lib/netbeans/enterprise/modules/ext/glassfish-jspparser-5.1.0.jar:/usr/lib/netbeans/enterprise/modules/ext/jstl-impl.jar:/usr/lib/netbeans/enterprise/modules/ext/jsf-2_2/javax.faces.jar" />
+    <property name="libs.jsp-compilation.classpath" value="/usr/lib/netbeans/extide/ant/lib/ant.jar:/usr/lib/netbeans/enterprise/modules/ext/servlet4.0-jsp2.3-api.jar:/usr/lib/netbeans/enterprise/modules/ext/glassfish-jspparser-5.1.0.jar:/usr/lib/netbeans/enterprise/modules/ext/jsf-2_2/javax.faces.jar:/usr/lib/netbeans/enterprise/modules/ext/jstl-api.jar:/usr/lib/netbeans/extide/ant/lib/ant-launcher.jar" />
+    <property name="org.apache.commons.logging.Log" value="org.apache.commons.logging.impl.Jdk14Logger" />
+    <property name="libs.javaee-api-6.0.classpath" value="/usr/lib/netbeans/enterprise/modules/ext/javaee-api-6.0.jar" />
+    <property name="javac.includesfile.binary" value="/home/mj/Source/git/School/Editors/Probeklausur/null668395567" />
+    <property name="libs.javaee-api-7.0.classpath" value="/usr/lib/netbeans/enterprise/modules/ext/javaee-api-7.0.jar" />
+    <property name="libs.restapi.maven-pom" value="" />
+    <property name="do.depend" value="false" />
+    <property name="javadoc.preview" value="true" />
+    <property name="libs.jakartaee-web-api-10.0.src" value="" />
+    <property name="ant.file.Produktverwaltung" value="/home/mj/Source/git/School/Editors/Probeklausur/build.xml" />
+    <property name="sun.arch.data.model" value="64" />
+    <property name="libs.jakartaee-web-api-9.0.maven-pom" value="" />
+    <property name="libs.javaee-endorsed-api-7.0.src" value="" />
+    <property name="annotation.processing.enabled" value="true" />
+    <property name="libs.junit_5.src" value="/usr/lib/netbeans/platform/docs/junit-jupiter-api-5.10.3-sources.jar:/usr/lib/netbeans/platform/docs/junit-jupiter-params-5.10.3-sources.jar:/usr/lib/netbeans/platform/docs/junit-jupiter-engine-5.10.3-sources.jar:/usr/lib/netbeans/platform/docs/opentest4j-1.3.0-sources.jar" />
+    <property name="libs.jaxb.classpath" value="/usr/lib/netbeans/ide/modules/ext/jaxb/jaxb-impl.jar:/usr/lib/netbeans/ide/modules/ext/jaxb/jaxb-xjc.jar:/usr/lib/netbeans/ide/modules/ext/jaxb/activation.jar:/usr/lib/netbeans/ide/modules/ext/jaxb/api/jaxb-api.jar" />
+    <property name="libs.javaee-api-8.0.classpath" value="/usr/lib/netbeans/enterprise/modules/ext/javaee-api-8.0.jar" />
+    <property name="platforms.Temurin_21.0.13_9.bootclasspath" value="/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/java.base/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/java.compiler/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/java.datatransfer/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/java.desktop/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/java.instrument/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/java.logging/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/java.management/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/java.management.rmi/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/java.naming/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/java.net.http/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/java.prefs/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/java.rmi/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/java.scripting/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/java.se/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/java.security.jgss/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/java.security.sasl/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/java.smartcardio/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/java.sql/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/java.sql.rowset/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/java.transaction.xa/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/java.xml/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/java.xml.crypto/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.accessibility/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.attach/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.charsets/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.compiler/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.crypto.cryptoki/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.crypto.ec/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.dynalink/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.editpad/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.hotspot.agent/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.httpserver/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.incubator.vector/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.internal.ed/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.internal.jvmstat/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.internal.le/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.internal.opt/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.internal.vm.ci/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.internal.vm.compiler/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.internal.vm.compiler.management/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.jartool/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.javadoc/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.jcmd/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.jconsole/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.jdeps/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.jdi/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.jdwp.agent/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.jfr/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.jlink/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.jpackage/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.jshell/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.jsobject/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.jstatd/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.localedata/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.management/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.management.agent/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.management.jfr/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.naming.dns/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.naming.rmi/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.net/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.nio.mapmode/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.random/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.sctp/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.security.auth/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.security.jgss/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.unsupported/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.unsupported.desktop/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.xml.dom/:/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9/!/modules/jdk.zipfs/" />
+    <property name="libs.CopyLibs.src" value="" />
+    <property name="guice_custom_class_loading" value="CHILD" />
+    <property name="javac.source" value="17" />
+    <property name="java.specification.vendor" value="Oracle Corporation" />
+    <property name="java.version.date" value="2026-11-17" />
+    <property name="java.home" value="/usr/lib/jvm/java-21-openjdk" />
+    <property name="work.dir" value="/home/mj/Source/git/School/Editors/Probeklausur" />
+    <property name="javac.test.compilerargs" value="" />
+    <property name="jna.boot.library.name" value="jnidispatch-nb" />
+    <property name="libs.PostgreSQLDriver.classpath" value="/usr/lib/netbeans/ide/modules/ext/postgresql-42.5.4.jar" />
+    <property name="libs.graaljs.javadoc" value="" />
+    <property name="libs.JAXB-ENDORSED.src" value="" />
+    <property name="manifest.encoding" value="UTF-8" />
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers" />
+    <property name="libs.graaljs.classpath" value="/usr/lib/netbeans/webcommon/modules/ext/js-launcher-24.0.0.jar:/usr/lib/netbeans/webcommon/modules/ext/js-language-24.0.0.jar:/usr/lib/netbeans/webcommon/modules/ext/js-scriptengine-24.0.0.jar:/usr/lib/netbeans/webcommon/modules/ext/regex-24.0.0.jar:/usr/lib/netbeans/webcommon/modules/ext/icu4j-24.0.0.jar:/usr/lib/netbeans/ide/modules/ext/collections-24.0.0.jar:/usr/lib/netbeans/ide/modules/ext/jline-24.0.0.jar:/usr/lib/netbeans/ide/modules/ext/jniutils-24.0.0.jar:/usr/lib/netbeans/ide/modules/ext/launcher-common-24.0.0.jar:/usr/lib/netbeans/ide/modules/ext/nativeimage-24.0.0.jar:/usr/lib/netbeans/ide/modules/ext/polyglot-24.0.0.jar:/usr/lib/netbeans/ide/modules/ext/word-24.0.0.jar:/usr/lib/netbeans/ide/modules/ext/truffle-api-24.0.0.jar:/usr/lib/netbeans/ide/modules/ext/truffle-compiler-24.0.0.jar:/usr/lib/netbeans/ide/modules/ext/truffle-runtime-24.0.0.jar" />
+    <property name="libs.javaee-web-api-6.0.classpath" value="/usr/lib/netbeans/enterprise/modules/ext/javaee-web-api-6.0.jar" />
+    <property name="libs.jsp-compiler.javadoc" value="" />
+    <property name="libs.javaee-web-api-7.0.classpath" value="/usr/lib/netbeans/enterprise/modules/ext/javaee-web-api-7.0.jar" />
+    <property name="file.encoding" value="UTF-8" />
+    <property name="java.util.logging.config.class" value="org.netbeans.core.startup.TopLogging" />
+    <property name="https.nonProxyHosts" value="localhost|127.0.0.1|gayming-machine-cachyos" />
+    <property name="libs.restlib.javadoc" value="" />
+    <property name="libs.absolutelayout.classpath" value="/usr/lib/netbeans/java/modules/ext/AbsoluteLayout.jar" />
+    <property name="do.archive" value="true" />
+    <property name="built-jar.properties" value="/home/mj/Source/git/School/Editors/Probeklausur/build/built-jar.properties" />
+    <property name="nb.native.filechooser" value="false" />
+    <property name="libs.testng.src" value="" />
+    <property name="libs.javaee-web-api-8.0.classpath" value="/usr/lib/netbeans/enterprise/modules/ext/javaee-web-api-8.0.jar" />
+    <property name="platform.active" value="default_platform" />
+    <property name="manifest.file" value="manifest.mf" />
+    <property name="stderr.encoding" value="UTF-8" />
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle" />
+    <property name="default.javac.source" value="21" />
+    <property name="libs.javaee-web-api-8.0.javadoc" value="/usr/lib/netbeans/enterprise/docs/javaee-doc-api.jar" />
+    <property name="netbeans.dynamic.classpath" value="/usr/lib/netbeans/platform/core/asm-9.9.jar:/usr/lib/netbeans/platform/core/asm-commons-9.9.jar:/usr/lib/netbeans/platform/core/asm-tree-9.9.jar:/usr/lib/netbeans/platform/core/core-base.jar:/usr/lib/netbeans/platform/core/core.jar:/usr/lib/netbeans/platform/core/org-netbeans-libs-asm.jar:/usr/lib/netbeans/platform/core/org-openide-filesystems-compat8.jar:/usr/lib/netbeans/platform/core/org-openide-filesystems.jar:/usr/lib/netbeans/nb/core/org-netbeans-upgrader.jar:/usr/lib/netbeans/nb/core/locale/core_nb.jar" />
+    <property name="flatlaf.nativeLibraryPath" value="system" />
+    <property name="libs.eclipselinkmodelgen.classpath" value="/usr/lib/netbeans/java/modules/ext/eclipselink/org.eclipse.persistence.jpa.modelgen.processor-2.7.12.jar" />
+    <property name="truffle.UseFallbackRuntime" value="true" />
+    <property name="javac.systemmodulepath.cmd.line.arg" value="" />
+    <property name="netbeans.buildnumber" value="30-46c1feab2cb98b58ae1eccb4f9fba1c29137cf5d" />
+    <property name="php.global.include.path" value="" />
+    <property name="endorsed.classpath.cmd.line.arg" value="" />
+    <property name="libs.jpa20-persistence.maven-pom" value="" />
+    <property name="build.sysclasspath" value="ignore" />
+    <property name="os.name" value="Linux" />
+    <property name="libs.CopyLibs.maven-pom" value="" />
+    <property name="libs.jakartaee-api-8.0.maven-pom" value="" />
+    <property name="jdkBug6558476" value="false" />
+    <property name="http.nonProxyHosts" value="localhost|127.0.0.1|gayming-machine-cachyos" />
+    <property name="main.class" value="evp.Start" />
+    <property name="libs.jsp-compilation-syscp.javadoc" value="" />
+    <property name="source.encoding" value="UTF-8" />
+    <property name="libs.javaee-api-7.0.javadoc" value="/usr/lib/netbeans/enterprise/docs/javaee-doc-api.jar" />
+    <property name="flatlaf.updateUIOnSystemFontChange" value="false" />
+    <property name="libs.spring-webmvc5.0.src" value="" />
+    <property name="libs.jsf20.maven-pom" value="" />
+    <property name="libs.restlib.classpath" value="/usr/lib/netbeans/enterprise/modules/ext/jersey2/jakarta.annotation-api-2.1.1.jar:/usr/lib/netbeans/enterprise/modules/ext/jersey2/jakarta.persistence-api-2.2.3.jar:/usr/lib/netbeans/enterprise/modules/ext/jersey2/jakarta.servlet-api-4.0.4.jar:/usr/lib/netbeans/enterprise/modules/ext/jersey2/jakarta.validation-api-2.0.2.jar:/usr/lib/netbeans/enterprise/modules/ext/jersey2/jakarta.xml.bind-api-2.3.3.jar:/usr/lib/netbeans/enterprise/modules/ext/jersey2/jersey-client-2.35.jar:/usr/lib/netbeans/enterprise/modules/ext/jersey2/jersey-common-2.35.jar:/usr/lib/netbeans/enterprise/modules/ext/jersey2/jersey-server-2.35.jar:/usr/lib/netbeans/enterprise/modules/ext/jersey2/jersey-entity-filtering-2.35.jar:/usr/lib/netbeans/enterprise/modules/ext/jersey2/jersey-hk2-2.35.jar:/usr/lib/netbeans/enterprise/modules/ext/jersey2/jersey-media-moxy-2.35.jar:/usr/lib/netbeans/enterprise/modules/ext/jersey2/jersey-container-servlet-2.35.jar:/usr/lib/netbeans/enterprise/modules/ext/jersey2/jersey-container-servlet-core-2.35.jar:/usr/lib/netbeans/enterprise/modules/ext/jersey2/hk2-api-2.6.1.jar:/usr/lib/netbeans/enterprise/modules/ext/jersey2/hk2-locator-2.6.1.jar:/usr/lib/netbeans/enterprise/modules/ext/jersey2/hk2-utils-2.6.1.jar:/usr/lib/netbeans/platform/modules/ext/jersey2/jakarta.inject-2.6.1.jar:/usr/lib/netbeans/enterprise/modules/ext/jersey2/aopalliance-repackaged-2.6.1.jar:/usr/lib/netbeans/enterprise/modules/ext/jersey2/osgi.core-8.0.0.jar:/usr/lib/netbeans/enterprise/modules/ext/jersey2/osgi-resource-locator-1.0.3.jar:/usr/lib/netbeans/java/modules/ext/eclipselink/org.eclipse.persistence.core-2.7.12.jar:/usr/lib/netbeans/java/modules/ext/eclipselink/org.eclipse.persistence.asm-9.4.0.jar:/usr/lib/netbeans/java/modules/ext/eclipselink/org.eclipse.persistence.antlr-2.7.12.jar:/usr/lib/netbeans/java/modules/ext/eclipselink/org.eclipse.persistence.jpa-2.7.12.jar:/usr/lib/netbeans/java/modules/ext/eclipselink/org.eclipse.persistence.jpa.jpql-2.7.12.jar:/usr/lib/netbeans/java/modules/ext/eclipselink/org.eclipse.persistence.moxy-2.7.12.jar" />
+    <property name="libs.jakartaee-web-api-8.0.javadoc" value="/usr/lib/netbeans/enterprise/docs/jakartaee8-doc-api.jar" />
+    <property name="libs.graaljs.src" value="" />
+    <property name="run.jvmargs" value="" />
+    <property name="libs.primefaces.src" value="" />
+    <property name="platforms.Oracle_OpenJDK_21.0.2_13.bootclasspath" value="/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/java.base/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/java.compiler/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/java.datatransfer/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/java.desktop/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/java.instrument/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/java.logging/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/java.management/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/java.management.rmi/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/java.naming/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/java.net.http/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/java.prefs/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/java.rmi/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/java.scripting/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/java.se/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/java.security.jgss/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/java.security.sasl/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/java.smartcardio/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/java.sql/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/java.sql.rowset/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/java.transaction.xa/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/java.xml/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/java.xml.crypto/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.accessibility/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.attach/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.charsets/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.compiler/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.crypto.cryptoki/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.crypto.ec/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.dynalink/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.editpad/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.hotspot.agent/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.httpserver/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.incubator.vector/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.internal.ed/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.internal.jvmstat/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.internal.le/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.internal.opt/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.internal.vm.ci/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.internal.vm.compiler/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.internal.vm.compiler.management/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.jartool/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.javadoc/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.jcmd/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.jconsole/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.jdeps/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.jdi/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.jdwp.agent/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.jfr/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.jlink/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.jpackage/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.jshell/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.jsobject/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.jstatd/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.localedata/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.management/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.management.agent/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.management.jfr/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.naming.dns/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.naming.rmi/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.net/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.nio.mapmode/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.random/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.sctp/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.security.auth/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.security.jgss/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.unsupported/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.unsupported.desktop/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.xml.dom/:/home/mj/NetBeansJDKs/openjdk-21.0.2_linux-x64_bin.tar/jdk-21.0.2/!/modules/jdk.zipfs/" />
+    <property name="ant.file" value="/home/mj/Source/git/School/Editors/Probeklausur/build.xml" />
+    <property name="stdout.encoding" value="UTF-8" />
+    <property name="path.separator" value=":" />
+    <property name="libs.JAXB-ENDORSED.classpath" value="/usr/lib/netbeans/ide/modules/ext/jaxb/api/jaxb-api.jar" />
+    <property name="libs.restlib.src" value="" />
+    <property name="build.test.results.dir" value="build/test/results" />
+    <property name="libs.jaxws21.javadoc" value="/usr/lib/netbeans/java/docs/jaxws-api-doc.zip" />
+    <property name="libs.javaee-endorsed-api-6.0.javadoc" value="/usr/lib/netbeans/enterprise/docs/javaee-doc-api.jar" />
+    <property name="ap.processors.internal" value="" />
+    <property name="libs.jstl-jakarta.maven-pom" value="" />
+    <property name="module.name" value="" />
+    <property name="libs.spring-webmvc5.0.javadoc" value="" />
+    <property name="sun.java2d.uiScale" value="1.0" />
+    <property name="libs.hamcrest.javadoc" value="" />
+    <property name="java.vm.info" value="mixed mode, sharing" />
+    <property name="libs.primefaces.classpath" value="/usr/lib/netbeans/enterprise/modules/ext/primefaces/primefaces-5.0.jar" />
+    <property name="libs.jaxws21.maven-pom" value="" />
+    <property name="run.test.classpath" value="lib/hsqldb-2.7.4.jar:build/classes:lib/junit-4.13.2.jar:lib/hamcrest-core-1.3.jar:build/test/classes" />
+    <property name="dist.jlink.output" value="dist/jlink/${application.title}" />
+    <property name="java.class.version" value="65.0" />
+    <property name="javadoc.encoding.used" value="UTF-8" />
+    <property name="src.dir" value="src" />
+    <property name="debug.classpath" value="lib/hsqldb-2.7.4.jar:build/classes" />
+    <property name="ant.project.default-target" value="jar" />
+    <property name="excludes" value="" />
+    <property name="libs.javaee-api-7.0.src" value="" />
+    <property name="sun.jnu.encoding" value="UTF-8" />
+    <property name="libs.junit_4.javadoc" value="/usr/lib/netbeans/platform/docs/junit-4.13.2-javadoc.jar" />
+    <property name="run.test.jvmargs" value="" />
+    <property name="sun.java2d.dpiaware" value="true" />
+    <property name="main.class.available" value="true" />
+    <property name="libs.jsf20.javadoc" value="/usr/lib/netbeans/enterprise/docs/javaee-doc-api.jar" />
+    <property name="netbeans.importclass" value="org.netbeans.upgrade.AutoUpgrade" />
+    <property name="netbeans.autoupdate.version" value="1.23" />
+    <property name="empty.dir" value="/home/mj/Source/git/School/Editors/Probeklausur/build/empty" />
+    <property name="platforms.Temurin_21.0.13_9.home" value="/home/mj/NetBeansJDKs/OpenJDK21U-jdk_x64_linux_hotspot_21.0.13_9.tar/jdk-21.0.13+9" />
+    <property name="libs.jakartaee-api-10.0.classpath" value="/usr/lib/netbeans/enterprise/modules/ext/jakarta.jakartaee-api-10.0.0.jar" />
+    <property name="netbeans.user" value="/home/mj/.netbeans/30" />
+    <property name="javac.includes.binary" value="/home/mj/Source/git/School/Editors/Probeklausur/build/test/classes/evp/ProduktverwaltungTest.class" />
+    <property name="file.separator" value="/" />
+    <property name="line.separator" value="&#xa;" />
+    <property name="libs.spring-webmvc5.0.classpath" value="/usr/lib/netbeans/java/modules/ext/spring-5/spring-webmvc-5.3.31.jar" />
+    <property name="org.apache.commons.logging.LogFactory" value="org.apache.commons.logging.impl.LogFactoryImpl" />
+    <property name="javac.debug" value="true" />
+    <property name="libs.restlib.maven-pom" value="" />
+    <property name="awt.useSystemAAFontSettings" value="lcd_hrgb" />
+    <property name="libs.testng.classpath" value="/usr/lib/netbeans/platform/modules/ext/testng-6.14.3.jar:/usr/lib/netbeans/platform/modules/ext/jcommander-1.78.jar" />
+    <property name="libs.jsp-compiler.src" value="" />
+    <property name="user.name" value="mj" />
+    <property name="build.classes.dir" value="build/classes" />
+    <property name="nb.junit.single" value="false" />
+    <property name="nb.internal.action.name" value="test.single" />
+    <property name="libs.javaee-api-8.0.maven-pom" value="" />
+    <property name="libs.jaxws21.src" value="" />
+    <property name="libs.jakartaee-web-api-9.0.javadoc" value="/usr/lib/netbeans/enterprise/docs/jakartaee9-doc-api.jar" />
+    <property name="apple.awt.application.appearance" value="system" />
+    <property name="jna.loaded" value="true" />
+    <property name="libs.junit_5.maven-pom" value="" />
+    <property name="libs.jpa20-persistence.javadoc" value="/usr/lib/netbeans/java/modules/ext/docs/jakarta.persistence-2.2.3-doc.zip" />
+    <property name="ant.junit.enabletestlistenerevents" value="true" />
+    <property name="libs.JWSAntTasks.src" value="" />
+    <property name="ant.home" value="/usr/lib/netbeans/extide/ant" />
+    <property name="debug.test.classpath" value="lib/hsqldb-2.7.4.jar:build/classes:lib/junit-4.13.2.jar:lib/hamcrest-core-1.3.jar:build/test/classes" />
+    <property name="have.tests" value="true" />
+    <property name="testng.debug.mode" value="" />
+    <property name="javac.target" value="17" />
+    <property name="ant.version" value="Apache Ant(TM) version 1.10.17 compiled on April 6 2026" />
+    <property name="libs.absolutelayout.maven-pom" value="" />
+    <property name="java.failonerror" value="true" />
+    <property name="javac.modulepath" value="" />
+    <property name="libs.spring-framework500.src" value="" />
+    <property name="user.properties.file" value="/home/mj/.netbeans/30/build.properties" />
+    <property name="libs.javaee-api-6.0.src" value="" />
+    <property name="javac.includes" value="evp/ProduktverwaltungTest.java" />
+    <property name="netbeans.autoupdate.country" value="US" />
+    <property name="java.class.path" value="/home/mj/Source/git/School/Editors/Probeklausur/lib/hsqldb-2.7.4.jar:/home/mj/Source/git/School/Editors/Probeklausur/build/classes:/home/mj/Source/git/School/Editors/Probeklausur/lib/junit-4.13.2.jar:/home/mj/Source/git/School/Editors/Probeklausur/lib/hamcrest-core-1.3.jar:/home/mj/Source/git/School/Editors/Probeklausur/build/test/classes:/usr/lib/netbeans/extide/ant/lib/ant-launcher.jar:/usr/lib/netbeans/extide/ant/lib/ant.jar:/usr/lib/netbeans/extide/ant/lib/ant-junit.jar:/usr/lib/netbeans/extide/ant/lib/ant-junit4.jar" />
+    <property name="libs.javaee-web-api-6.0.maven-pom" value="" />
+    <property name="java.vm.vendor" value="Arch Linux" />
+    <property name="platforms.JDK_25__System_.bootclasspath" value="/usr/lib/jvm/java-25-openjdk/!/modules/java.base/:/usr/lib/jvm/java-25-openjdk/!/modules/java.compiler/:/usr/lib/jvm/java-25-openjdk/!/modules/java.datatransfer/:/usr/lib/jvm/java-25-openjdk/!/modules/java.desktop/:/usr/lib/jvm/java-25-openjdk/!/modules/java.instrument/:/usr/lib/jvm/java-25-openjdk/!/modules/java.logging/:/usr/lib/jvm/java-25-openjdk/!/modules/java.management/:/usr/lib/jvm/java-25-openjdk/!/modules/java.management.rmi/:/usr/lib/jvm/java-25-openjdk/!/modules/java.naming/:/usr/lib/jvm/java-25-openjdk/!/modules/java.net.http/:/usr/lib/jvm/java-25-openjdk/!/modules/java.prefs/:/usr/lib/jvm/java-25-openjdk/!/modules/java.rmi/:/usr/lib/jvm/java-25-openjdk/!/modules/java.scripting/:/usr/lib/jvm/java-25-openjdk/!/modules/java.se/:/usr/lib/jvm/java-25-openjdk/!/modules/java.security.jgss/:/usr/lib/jvm/java-25-openjdk/!/modules/java.security.sasl/:/usr/lib/jvm/java-25-openjdk/!/modules/java.smartcardio/:/usr/lib/jvm/java-25-openjdk/!/modules/java.sql/:/usr/lib/jvm/java-25-openjdk/!/modules/java.sql.rowset/:/usr/lib/jvm/java-25-openjdk/!/modules/java.transaction.xa/:/usr/lib/jvm/java-25-openjdk/!/modules/java.xml/:/usr/lib/jvm/java-25-openjdk/!/modules/java.xml.crypto/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.accessibility/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.attach/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.charsets/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.compiler/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.crypto.cryptoki/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.crypto.ec/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.dynalink/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.editpad/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.graal.compiler/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.graal.compiler.management/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.hotspot.agent/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.httpserver/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.incubator.vector/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.internal.ed/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.internal.jvmstat/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.internal.le/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.internal.md/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.internal.opt/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.internal.vm.ci/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.jartool/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.javadoc/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.jcmd/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.jconsole/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.jdeps/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.jdi/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.jdwp.agent/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.jfr/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.jlink/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.jpackage/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.jshell/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.jsobject/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.jstatd/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.localedata/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.management/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.management.agent/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.management.jfr/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.naming.dns/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.naming.rmi/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.net/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.nio.mapmode/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.sctp/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.security.auth/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.security.jgss/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.unsupported/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.unsupported.desktop/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.xml.dom/:/usr/lib/jvm/java-25-openjdk/!/modules/jdk.zipfs/" />
+    <property name="ap.supported.internal" value="true" />
+    <property name="netbeans.home+have.tests" value="true" />
+    <property name="test.binaryexcludes" value="" />
+    <property name="javac.compilerargs" value="" />
+    <property name="libs.jstl.maven-pom" value="" />
+    <property name="libs.jakartaee-web-api-8.0.src" value="" />
+    <property name="sun.cpu.endian" value="little" />
+    <property name="libs.jakartaee-api-9.0.src" value="" />
+    <property name="libs.jakartaee-web-api-11.0.javadoc" value="/usr/lib/netbeans/enterprise/docs/jakartaee11-doc-api.jar" />
+    <property name="libs.junit_4.src" value="/usr/lib/netbeans/platform/docs/junit-4.13.2-sources.jar" />
+    <property name="user.language" value="en" />
+    <property name="copylibs.rebase" value="true" />
+    <property name="libs.javaee-web-api-6.0.src" value="" />
+    <property name="maven.defaultProjectBuilder.disableGlobalModelCache" value="true" />
+    <property name="libs.javaee-api-8.0.src" value="" />
+    <property name="ant.java.version" value="21" />
+    <property name="libs.junit_4.classpath" value="/usr/lib/netbeans/platform/modules/ext/junit-4.13.2.jar" />
+    <property name="libs.jakartaee-api-9.0.javadoc" value="/usr/lib/netbeans/enterprise/docs/jakartaee9-doc-api.jar" />
+    <property name="test.binarytestincludes" value="" />
+    <property name="libs.junit_4.maven-pom" value="" />
+    <property name="libs.spring-webmvc5.0.maven-pom" value="" />
+    <property name="libs.jsp-compiler.maven-pom" value="" />
+    <property name="runtime.encoding" value="UTF-8" />
+    <property name="libs.jakartaee-web-api-10.0.javadoc" value="/usr/lib/netbeans/enterprise/docs/jakartaee10-doc-api.jar" />
+    <property name="libs.jakartaee-web-api-8.0.classpath" value="/usr/lib/netbeans/enterprise/modules/ext/jakarta.jakartaee-web-api-8.0.0.jar" />
+    <property name="javac.classpath" value="lib/hsqldb-2.7.4.jar" />
+    <property name="dist.jlink.dir" value="dist/jlink" />
+    <property name="nb.junit.batch" value="true" />
+    <property name="libs.jakartaee-web-api-10.0.maven-pom" value="" />
+    <property name="build.test.classes.dir" value="build/test/classes" />
+    <property name="ant.project.invoked-targets" value="test-single" />
+    <property name="platforms.JDK_25__System_.compiler" value="modern" />
+    <property name="libs.jstl.classpath" value="/usr/lib/netbeans/enterprise/modules/ext/jstl-impl.jar:/usr/lib/netbeans/enterprise/modules/ext/jstl-api.jar" />
+    <property name="ap.cmd.line.internal" value="" />
+    <property name="jna.platform.library.path" value="/usr/lib64:/lib64:/usr/lib:/lib:/usr/lib32:/usr/lib/libfakeroot" />
+    <property name="libs.PostgreSQLDriver.src" value="" />
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/" />
+    <property name="annotation.processing.source.output" value="build/generated-sources/ap-source-output" />
+    <property name="libs.javaee-endorsed-api-6.0.maven-pom" value="" />
+    <property name="user.dir" value="/home/mj/Source/git/School/Editors/Probeklausur" />
+    <property name="platform.java" value="/usr/lib/jvm/java-21-openjdk/bin/java" />
+    <property name="application.args" value="" />
+    <property name="org.xml.sax.driver" value="com.sun.org.apache.xerces.internal.jaxp.SAXParserImpl$JAXPSAXParser" />
+    <property name="libs.jakartaee-web-api-8.0.maven-pom" value="" />
+    <property name="libs.eclipselink.src" value="" />
+    <property name="java.vm.version" value="21.0.13.1+2" />
+    <property name="libs.metro.javadoc" value="/usr/lib/netbeans/enterprise/docs/webservices-api-javadoc.jar:/usr/lib/netbeans/enterprise/docs/webservices-extra-javadoc.jar:/usr/lib/netbeans/enterprise/docs/webservices-extra-api-javadoc.jar:/usr/lib/netbeans/enterprise/docs/webservices-rt-javadoc.jar:/usr/lib/netbeans/enterprise/docs/webservices-tools-javadoc.jar" />
+    <property name="libs.jakartaee-web-api-9.0.src" value="" />
+    <property name="libs.jakartaee-web-api-10.0.classpath" value="/usr/lib/netbeans/enterprise/modules/ext/jakarta.jakartaee-web-api-10.0.0.jar" />
+    <property name="test.class" value="evp.ProduktverwaltungTest" />
+    <property name="sun.awt.datatransfer.timeout" value="1000" />
+    <property name="annotation.processing.run.all.processors" value="true" />
+    <property name="libs.jakartaee-api-8.0.src" value="" />
+    <property name="libs.javaee-web-api-7.0.src" value="" />
+    <property name="junit.forkmode" value="perTest" />
+    <property name="libs.jsp-compiler.classpath" value="/usr/lib/netbeans/enterprise/ant/extra/jspcompile.jar" />
+    <property name="libs.javaee-endorsed-api-6.0.classpath" value="/usr/lib/netbeans/enterprise/modules/ext/javaee6-endorsed/javax.annotation.jar:/usr/lib/netbeans/enterprise/modules/ext/javaee6-endorsed/jaxb-api-osgi.jar:/usr/lib/netbeans/enterprise/modules/ext/javaee6-endorsed/webservices-api-osgi.jar" />
+  </properties>
+  <testcase classname="evp.ProduktverwaltungTest" name="test010Title" time="0.259" />
+  <testcase classname="evp.ProduktverwaltungTest" name="test020URLbeimStart" time="0.142" />
+  <testcase classname="evp.ProduktverwaltungTest" name="test030UserBeimStart" time="0.125" />
+  <testcase classname="evp.ProduktverwaltungTest" name="test040PasswortBeimStart" time="0.123" />
+  <testcase classname="evp.ProduktverwaltungTest" name="test050ComboBoxBeimStart" time="0.118" />
+  <testcase classname="evp.ProduktverwaltungTest" name="test060URLnachAuswahlVonItem1" time="0.122" />
+  <testcase classname="evp.ProduktverwaltungTest" name="test070ComboboxNachDerAblageEinerURL" time="0.121" />
+  <testcase classname="evp.ProduktverwaltungTest" name="test080ProduktauswahlBeimStart" time="0.114" />
+  <testcase classname="evp.ProduktverwaltungTest" name="test090FehlerhafteAnmeldung" time="0.223" />
+  <testcase classname="evp.ProduktverwaltungTest" name="test095FehlerhafteNachErfolgreicherAnmeldung" time="0.324" />
+  <testcase classname="evp.ProduktverwaltungTest" name="test100KorrekteAnmeldung" time="0.22" />
+  <testcase classname="evp.ProduktverwaltungTest" name="test110ProduktAuswahlNachAnmeldung" time="0.216" />
+  <testcase classname="evp.ProduktverwaltungTest" name="test120ProduktAuswahlUmsatzNachAnmeldung" time="0.217" />
+  <testcase classname="evp.ProduktverwaltungTest" name="test130TabellenUeberschriftenNachAnmeldung" time="0.224" />
+  <testcase classname="evp.ProduktverwaltungTest" name="test140TabelleNrNamePreisNachAnmeldung" time="0.227" />
+  <testcase classname="evp.ProduktverwaltungTest" name="test150TabelleUmsatzNachAnmeldung" time="0.227" />
+  <testcase classname="evp.ProduktverwaltungTest" name="test160ButtonAB" time="0.215" />
+  <testcase classname="evp.ProduktverwaltungTest" name="test170ButtonAUF" time="0.215" />
+  <testcase classname="evp.ProduktverwaltungTest" name="test180EingabeGueltigeNr" time="0.217" />
+  <testcase classname="evp.ProduktverwaltungTest" name="test190EingabeUngueltigeNr" time="0.216" />
+  <testcase classname="evp.ProduktverwaltungTest" name="test200PreisAendern" time="0.418" />
+  <testcase classname="evp.ProduktverwaltungTest" name="test210ProduktEinfuegen" time="0.52" />
+  <testcase classname="evp.ProduktverwaltungTest" name="test220ProduktLoeschen" time="0.418" />
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[Fehler: java.sql.SQLInvalidAuthorizationSpecException: invalid authorization specification: SA beim Verbindungsaufbau.
+Fehler: java.sql.SQLInvalidAuthorizationSpecException: invalid authorization specification: SA beim Verbindungsaufbau.
+]]></system-err>
+</testsuite>
