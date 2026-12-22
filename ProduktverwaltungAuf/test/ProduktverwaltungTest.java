@@ -283,6 +283,19 @@ public class ProduktverwaltungTest {
         assertEquals("neues Produkt", getOnEDT(() -> frame.tfName.getText()));
         assertEquals(0.00, Double.parseDouble(getOnEDT(() -> frame.ffPreis.getText()).replace(',', '.')), 0.001);
     }
+    
+    @Test
+    public void test215neuesProduktEinfuegen() {
+        anmelden("SA", "", "jdbc:hsqldb:hsql://localhost/");
+        int size = getOnEDT(() -> frame.jTable.getModel().getRowCount());
+        runOnEDT(() -> frame.buNeu.doClick());
+        assertTrue(size < getOnEDT(() -> frame.jTable.getModel().getRowCount()));
+        
+        runOnEDT(() -> frame.buAuf.doClick());
+        size = getOnEDT(() -> frame.jTable.getModel().getRowCount());
+        runOnEDT(() -> frame.buNeu.doClick());
+        assertTrue(size < getOnEDT(() -> frame.jTable.getModel().getRowCount()));
+    }
 
     @Test
     public void test220ProduktLoeschen() {

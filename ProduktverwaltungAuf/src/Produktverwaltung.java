@@ -432,7 +432,7 @@ public class Produktverwaltung extends javax.swing.JFrame {
             if (Integer.parseInt((String) jTable.getValueAt(i, 0)) == ausgangsNr) {
                 ausgangsNr += 1;
                 
-                neueProduktId(ausgangsNr);
+                ausgangsNr = neueProduktId(ausgangsNr);
                 break;
             }
         }
@@ -470,6 +470,7 @@ public class Produktverwaltung extends javax.swing.JFrame {
             paProduktauswahl.setVisible(true);
             
         } catch (SQLException ex) {
+            System.getLogger(Produktverwaltung.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
             taMeldungen.setText("Verbindungsaufbau zur Datenbank nicht moeglich");
             paProduktauswahl.setVisible(false);
         }
