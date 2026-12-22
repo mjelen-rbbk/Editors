@@ -350,11 +350,17 @@
           <Properties>
             <Property name="text" type="java.lang.String" value="neu"/>
           </Properties>
+          <Events>
+            <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="buNeuActionPerformed"/>
+          </Events>
         </Component>
         <Component class="javax.swing.JButton" name="buLoeschen">
           <Properties>
             <Property name="text" type="java.lang.String" value="l&#xf6;schen"/>
           </Properties>
+          <Events>
+            <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="buLoeschenActionPerformed"/>
+          </Events>
         </Component>
       </SubComponents>
     </Container>

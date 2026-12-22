@@ -175,8 +175,18 @@ public class Produktverwaltung extends javax.swing.JFrame {
         });
 
         buNeu.setText("neu");
+        buNeu.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                buNeuActionPerformed(evt);
+            }
+        });
 
         buLoeschen.setText("löschen");
+        buLoeschen.addActionListener(new java.awt.event.ActionListener() {
+            public void actionPerformed(java.awt.event.ActionEvent evt) {
+                buLoeschenActionPerformed(evt);
+            }
+        });
 
         javax.swing.GroupLayout paProduktauswahlLayout = new javax.swing.GroupLayout(paProduktauswahl);
         paProduktauswahl.setLayout(paProduktauswahlLayout);
@@ -360,13 +370,13 @@ public class Produktverwaltung extends javax.swing.JFrame {
     }//GEN-LAST:event_buAbActionPerformed
 
     private void ffNrActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_ffNrActionPerformed
-        selektiereZeile(sucheZeilenIndex());
+        selektiereZeile(sucheZeilenIndex(ffNr.getText()));
     }//GEN-LAST:event_ffNrActionPerformed
 
     private void buAendernActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_buAendernActionPerformed
         try (var con = db.getConnection()) {
             var ps = con.prepareStatement("UPDATE Product SET PRICE = ? WHERE ID = ?");
-            ps.setDouble(1, Double.parseDouble(ffPreis.getText()));
+            ps.setDouble(1, Double.parseDouble(ffPreis.getText().replace(',', '.')));
             ps.setString(2, ffNr.getText());
             
             ps.execute();
@@ -375,11 +385,44 @@ public class Produktverwaltung extends javax.swing.JFrame {
             taMeldungen.setText("Verbindungsaufbau zur Datenbank nicht moeglich");
         }
         
+        var selectedProduct = ffNr.getText();
         ladeDatenAusDatenbank();
+        selektiereZeile(sucheZeilenIndex(selectedProduct));
     }//GEN-LAST:event_buAendernActionPerformed
 
-    private int sucheZeilenIndex() {
-        var product = ffNr.getText();
+    private void buNeuActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_buNeuActionPerformed
+        try (var con = db.getConnection()) {
+            var ps = con.prepareStatement("INSERT INTO Product VALUES ?,?,?");
+            ps.setString(1, ffNr.getText());
+            ps.setString(2, tfName.getText());
+            ps.setDouble(3, Double.parseDouble(ffPreis.getText().replace(',', '.')));
+            
+            ps.execute();
+        } catch (SQLException ex) {
+            System.getLogger(Produktverwaltung.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
+            taMeldungen.setText("Verbindungsaufbau zur Datenbank nicht moeglich");
+        }
+        
+        ladeDatenAusDatenbank();
+        selektiereZeile(jTable.getRowCount() - 1);
+    }//GEN-LAST:event_buNeuActionPerformed
+
+    private void buLoeschenActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_buLoeschenActionPerformed
+        try (var con = db.getConnection()) {
+            var ps = con.prepareStatement("DELETE FROM Product WHERE ID = ?");
+            ps.setString(1, ffNr.getText());
+            
+            ps.execute();
+        } catch (SQLException ex) {
+            System.getLogger(Produktverwaltung.class.getName()).log(System.Logger.Level.ERROR, (String) null, ex);
+            taMeldungen.setText("Verbindungsaufbau zur Datenbank nicht moeglich");
+        }
+        
+        ladeDatenAusDatenbank();
+        selektiereZeile(jTable.getRowCount() - 1);
+    }//GEN-LAST:event_buLoeschenActionPerformed
+
+    private int sucheZeilenIndex(String product) {
         for (int i = 0; i < jTable.getRowCount(); i++) {
             if (jTable.getValueAt(i, 0).equals(product)) {
                 return i;
@@ -425,6 +468,8 @@ public class Produktverwaltung extends javax.swing.JFrame {
 
             
             var dbModel = (DefaultTableModel) jTable.getModel();
+            dbModel.setRowCount(0);
+            
             while (rs.next()) {
                 var rowData = new Vector<String>();
                 for (int i = 0; i < 3; i++) {
